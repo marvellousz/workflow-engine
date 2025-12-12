@@ -1,4 +1,4 @@
-# Workflow Engine
+# workflow engine
 
 A minimal workflow/graph engine for building agent workflows. Supports nodes, edges, branching, looping, and a tool registry system.
 
